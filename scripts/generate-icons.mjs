@@ -143,7 +143,7 @@ function sampleIconPixel(nx, ny) {
   return [r, g, b, 255];
 }
 
-function renderIcon(size) {
+export function renderIcon(size) {
   const rgba = Buffer.alloc(size * size * 4);
   const samples = 4; // 4x4 supersampling for smooth edges at 16, 48, 128
 
