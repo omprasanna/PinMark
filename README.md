@@ -4,6 +4,38 @@
 
 ---
 
+## Download & Install
+
+### Method 1: GitHub Releases (Recommended)
+Download the latest pre-built package directly from [**GitHub Releases**](https://github.com/omprasanna/PinMark/releases/latest):
+
+#### Microsoft Edge / Google Chrome / Brave / Arc
+1. Download `pinmark-chromium-v*.zip` from the [latest GitHub Release](https://github.com/omprasanna/PinMark/releases/latest).
+2. Extract the `.zip` archive to a folder on your computer.
+3. Open `edge://extensions` (or `chrome://extensions`).
+4. Toggle **Developer mode** ON.
+5. Click **Load unpacked** and select the extracted folder.
+
+#### Mozilla Firefox
+1. Download `pinmark-firefox-v*.zip` from the [latest GitHub Release](https://github.com/omprasanna/PinMark/releases/latest).
+2. Extract the `.zip` archive (or load the `.zip` file directly).
+3. Open `about:debugging#/runtime/this-firefox`.
+4. Click **Load Temporary Add-on...** and select `manifest.json` from the extracted folder (or the `.zip` file).
+
+---
+
+### Method 2: Microsoft Edge Add-ons
+1. Open the [**PinMark — Microsoft Edge Add-ons listing**](https://microsoftedge.microsoft.com/addons/detail/pinmark-%E2%80%94-visual-feedback/ihgabbkapjmcaegpgmabjgcahgikapdg).
+2. Click **Get**, then click **Add extension** to install automatically.
+
+---
+
+### Method 3: Firefox Add-ons *(on review)*
+1. Visit the [**PinMark — Firefox Add-ons (AMO) listing**](https://addons.mozilla.org/en-US/firefox/addon/pinmark-visual-feedback-bug-re/) *(currently **on review**)*.
+2. Once Mozilla completes the review, click **Add to Firefox** to install with automatic updates. In the meantime, install via **Method 1 (GitHub Releases)** above.
+
+---
+
 ## Features
 
 - **Flexible Capture Engine:**
