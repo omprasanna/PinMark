@@ -6,7 +6,11 @@
 
 ## Download & Install
 
-### Method 1: GitHub Releases (Recommended)
+### Official Store Listings (Recommended)
+- **Microsoft Edge:** [Install from Microsoft Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/pinmark-%E2%80%94-visual-feedback/ihgabbkapjmcaegpgmabjgcahgikapdg)
+- **Mozilla Firefox:** [Install from Firefox Add-ons (AMO)](https://addons.mozilla.org/addon/pinbug/)
+
+### GitHub Releases
 Download the latest pre-built package directly from [**GitHub Releases**](https://github.com/omprasanna/PinMark/releases/latest):
 
 #### Microsoft Edge / Google Chrome / Brave / Arc
@@ -21,18 +25,6 @@ Download the latest pre-built package directly from [**GitHub Releases**](https:
 2. Extract the `.zip` archive (or load the `.zip` file directly).
 3. Open `about:debugging#/runtime/this-firefox`.
 4. Click **Load Temporary Add-on...** and select `manifest.json` from the extracted folder (or the `.zip` file).
-
----
-
-### Method 2: Microsoft Edge Add-ons
-1. Open the [**PinMark — Microsoft Edge Add-ons listing**](https://microsoftedge.microsoft.com/addons/detail/pinmark-%E2%80%94-visual-feedback/ihgabbkapjmcaegpgmabjgcahgikapdg).
-2. Click **Get**, then click **Add extension** to install automatically.
-
----
-
-### Method 3: Firefox Add-ons *(on review)*
-1. Visit the [**PinMark — Firefox Add-ons (AMO) listing**](https://addons.mozilla.org/en-US/firefox/addon/pinmark-visual-feedback-bug-re/) *(currently **on review**)*.
-2. Once Mozilla completes the review, click **Add to Firefox** to install with automatic updates. In the meantime, install via **Method 1 (GitHub Releases)** above.
 
 ---
 
